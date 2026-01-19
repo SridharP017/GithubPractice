@@ -1,1 +1,4 @@
 Now i got the mistake we are taking another text to Github
+
+we have to make changes in Github to getg from Git Pull 
+
